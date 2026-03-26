@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    depends_on:
+      - redis
+    ports:
+      - '${PORT:-3000}:3000'
+    env_file:
+      - .env
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
