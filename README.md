@@ -308,19 +308,9 @@ Services:
 
 If `REDIS_URL` is set (example `redis://redis:6379`), app uses Redis cache.
 
-## CI
+## Screenshot/Video link
 
-GitHub Actions workflow is defined at:
-
-- `.github/workflows/ci.yml`
-
-On push/PR, CI runs:
-
-1. Install dependencies (`npm ci`)
-2. Lint
-3. Unit tests
-4. Build
-5. E2E tests
+- https://www.loom.com/share/77b26b27c55c4401b40cddfb3a33f359
 
 ## Troubleshooting
 
